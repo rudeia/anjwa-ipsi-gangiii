@@ -411,33 +411,18 @@
                     </div>
                 </div>
 
-                <!-- Location Map Right (Custom Vector Representation) -->
-                <div class="lg:col-span-7 bg-white rounded-3xl border border-slate-200 shadow-sm p-6 flex flex-col justify-between min-h-[350px]">
-                    <div class="w-full flex-grow flex flex-col items-center justify-center bg-slate-100 rounded-2xl relative overflow-hidden p-6 border border-slate-200/50">
-                        <!-- Custom SVG Map Mock -->
-                        <div class="text-center space-y-4 max-w-sm relative z-10">
-                            <!-- Custom Interactive Map Icon -->
-                            <div class="inline-flex relative mb-2">
-                                <span class="animate-ping absolute inline-flex h-12 w-12 rounded-full bg-brand-400 opacity-20 -left-2 -top-2"></span>
-                                <div class="w-8 h-8 rounded-full bg-brand-600 text-white flex items-center justify-center shadow-lg relative z-10">
-                                    <i class="fa-solid fa-school text-sm"></i>
-                                </div>
-                            </div>
-                            <h4 class="font-bold text-slate-900 text-base">안좌고등학교 열린학습실</h4>
-                            <p class="text-slate-500 text-xs sm:text-sm leading-relaxed">
-                                전라남도 신안군 안좌면 중부로 790-7 <br>
-                                (안좌중학교 옆 안좌고등학교 본관 건물 내 열린학습실)
-                            </p>
-                        </div>
-                        
-                        <!-- Map Grid background mock -->
-                        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#2563eb_1.5px,transparent_1.5px)] [background-size:16px_16px] pointer-events-none"></div>
-                        <div class="absolute inset-x-0 bottom-4 text-center z-10">
-                            <span class="bg-slate-900/85 text-white text-[10px] sm:text-xs px-3 py-1.5 rounded-full inline-flex items-center space-x-1 shadow-md">
-                                <i class="fa-solid fa-circle-info text-emerald-400"></i>
-                                <span>주차 공간 이용 가능</span>
-                            </span>
-                        </div>
+                <!-- Location Map Right (Real Interactive Map) -->
+                <div class="lg:col-span-7 bg-white rounded-3xl border border-slate-200 shadow-sm p-2 flex flex-col justify-between min-h-[350px]">
+                    <div class="w-full h-full rounded-2xl overflow-hidden relative">
+                        <iframe 
+                            src="https://maps.google.com/maps?q=전라남도%20신안군%20안좌면%20중부로%20790-7&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0; min-height: 350px;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
                     </div>
                 </div>
             </div>
